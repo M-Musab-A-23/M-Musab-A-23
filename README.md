@@ -13,6 +13,7 @@ I like making practical tools people actually use, from healthcare monitoring to
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**Findit**](https://github.com/M-Musab-A-23/Findit) | Private file search for Windows: find a file by its name, a word inside it, or what it was about | Python · FastAPI · SQLite · React · TypeScript |
 | [**Humraah**](https://github.com/humraah-co/humraah-web) | Higher-education guidance for girls in Pakistan: what to study, where, and how to pay for it | Next.js · TypeScript · Tailwind · Supabase |
 | [**QALB**](https://github.com/M-Musab-A-23/qalb) | IoMT cardiac monitoring: simulated ESP32 wearable streams ECG over MQTT, ML flags abnormal heartbeats | ESP32 · MQTT · Python · ML |
 | [**Churn Prediction with GNNs**](https://github.com/M-Musab-A-23/Churn-Prediction-Through-GNN) | GraphSAGE / GAT + GraphSMOTE vs. classical baselines on the Telco churn dataset | PyTorch Geometric · scikit-learn · XGBoost |
